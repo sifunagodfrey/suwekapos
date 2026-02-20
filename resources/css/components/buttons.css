@@ -1,0 +1,19 @@
+/* ==========================================================
+   COMPONENT: BUTTONS
+   ----------------------------------------------------------
+   Purpose:
+   - Shared button styling enhancements
+   - Visual improvements over Bootstrap defaults
+   - Animation and hover behavior
+
+   Does NOT define brand colors (handled in variables.css)
+========================================================== */
+.btn {
+    border-radius: 0.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+}

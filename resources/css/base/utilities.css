@@ -1,0 +1,21 @@
+/* ==========================================================
+   BASE: UTILITIES
+   ----------------------------------------------------------
+   Purpose:
+   - Custom utility helper classes
+   - Small reusable helpers (rounded, shadows, etc.)
+   - Lightweight overrides
+
+   Should remain minimal and reusable.
+========================================================== */
+.rounded-lg {
+    border-radius: 0.75rem !important;
+}
+
+.rounded-xl {
+    border-radius: 1rem !important;
+}
+
+.shadow-hover:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}

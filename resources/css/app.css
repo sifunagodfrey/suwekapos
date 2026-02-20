@@ -1,0 +1,34 @@
+/* =====================================================
+   Vendors
+===================================================== */
+@import "@fortawesome/fontawesome-free/css/all.min.css";
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+/* =====================================================
+   Base
+===================================================== */
+@import "./base/variables.css";
+@import "./base/base.css";
+@import "./base/utilities.css";
+
+/* =====================================================
+   Components
+===================================================== */
+@import "./components/buttons.css";
+@import "./components/cards.css";
+@import "./components/dropdowns.css";
+
+/* =====================================================
+   Frontend
+===================================================== */
+@import "./frontend/navbar.css";
+@import "./frontend/hero.css";
+@import "./frontend/footer.css";
+
+/* =====================================================
+   Admin
+===================================================== */
+@import "./admin/layout.css";
+@import "./admin/sidebar.css";
+@import "./admin/topbar.css";
+@import "./admin/dashboard.css";

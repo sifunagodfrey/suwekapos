@@ -1,0 +1,27 @@
+/* ==========================================================
+   FRONTEND: HERO SECTION
+   ----------------------------------------------------------
+   Purpose:
+   - Landing page hero styling
+   - Background overlay effects
+   - Marketing headline layout
+
+   Frontend only. Do NOT use in admin.
+========================================================== */
+.hero {
+    position: relative;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--text-light);
+    background: url('../images/hero-bg.jpg') center/cover no-repeat;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}

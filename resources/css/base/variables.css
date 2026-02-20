@@ -1,0 +1,27 @@
+/* ==========================================================
+   BASE: VARIABLES
+   ----------------------------------------------------------
+   Purpose:
+   - Define global brand colors
+   - Override Bootstrap CSS variables
+   - Central design tokens for entire application
+   - Used by both Frontend and Admin
+
+   Do NOT put layout or component styles here.
+   Only design tokens and CSS variables.
+========================================================== */
+:root {
+    --primary-color: #673de6;
+    --secondary-color: #c1b8f5;
+    --success-color: #22c55e;
+    --danger-color: #dc2626;
+    --light-bg: #f8f9fa;
+    --dark-bg: #121212;
+    --text-dark: #151d30;
+    --text-light: #f8f9fa;
+
+    /* Bootstrap overrides */
+    --bs-primary: #673de6;
+    --bs-success: #22c55e;
+    --bs-danger: #dc2626;
+}
